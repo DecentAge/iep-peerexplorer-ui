@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.4.8] - 2027-01-01
+### Changed
+- Maintenance and internal updates.
+
 ## [0.4.7] - 2026-12-09
 ### Changed
 - Maintenance and internal updates.
